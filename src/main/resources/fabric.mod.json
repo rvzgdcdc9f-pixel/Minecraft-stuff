@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "bzflip",
+  "version": "${version}",
+  "name": "BZ Flip Helper",
+  "description": "Shows ranked Bazaar flip suggestions from the public Hypixel API. Information only, no automation.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.bzflip.BzFlipMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
